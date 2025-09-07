@@ -1,0 +1,9 @@
+Table Name	Field Name	Data Type	Length	Allow Nulls	Key Type	Description
+Users	user_id	INT	Nil	NO	Primary Key	Unique ID for each user
+	full_name	VARCHAR	100	NO	Second Key	Full name of the user
+	email	VARCHAR	150	NO	Unique	Users email address
+	phone_number	VARCHAR	15	NO	Unique 	Users contact number
+	password_hash	VARCHAR	255	NO	Unique	Encrypted password
+	role	ENUM	Nil	NO	Unique	"User role:sender,receiver,courier,admin"
+	created_at	DATETIME	Nil	NO	Unique	Account creation timestamp
+	updated_at	DATETIME	Nil	YES	Unique 	Last profile update time

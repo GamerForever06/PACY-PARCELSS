@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Pacy Parcels</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Mulish', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #F6F1F1;
+            color: #4A4E69;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo img {
+            height: 60px;
+            transition: transform 0.3s;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+
+        nav a {
+            color: #4A4E69;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding: 10px 15px;
+            border-radius: 8px;
+            transition: color 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            color: #9A8C98;
+            transform: scale(1.05);
+        }
+
+        /* About Section */
+        .about-section {
+            padding-top: 100px;
+            text-align: center;
+            background-color: #F6F1F1;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #4A4E69;
+        }
+
+        p.intro {
+            font-size: 1.4rem;
+            margin-bottom: 50px;
+            color: #6D6875;
+        }
+
+        .founders {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .founder-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px;
+            width: 300px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .founder-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .founder-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid #B5838D;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #4A4E69;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #B5838D;
+        }
+
+        p {
+            font-size: 1rem;
+            color: #6D6875;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #F6F1F1;
+            color: #4A4E69;
+            padding: 40px;
+            text-align: center;
+            border-top: 2px solid #DAD7D7;
+        }
+
+        footer a {
+            color: #B5838D;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            color: #6D6875;
+        }
+
+        /* Media Queries */
+        @media (max-width: 768px) {
+            .founders {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <img src="pacy-parcels-high-resolution-logo.png" alt="Pacy Parcels Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="delivery-options.html">Delivery Options</a></li>
+                <li><a href="test.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <h1>Meet Our Founders</h1>
+        <p class="intro">Passionate minds behind Pacy Parcels, dedicated to delivering excellence within your campus.</p>
+
+        <div class="founders">
+            <div class="founder-card">
+                <img class="founder-img" src="https://via.placeholder.com/100" alt="Founder 1">
+                <h2>Alexandra Smith</h2>
+                <h3>Co-Founder & CEO</h3>
+                <p>Alexandra leads with vision and strategy, ensuring Pacy Parcels delivers not just parcels but also happiness on time.</p>
+            </div>
+
+            <div class="founder-card">
+                <img class="founder-img" src="https://via.placeholder.com/100" alt="Founder 2">
+                <h2>Michael Lee</h2>
+                <h3>Co-Founder & COO</h3>
+                <p>Michael is the operational backbone, bringing efficiency and innovation into the heart of our delivery systems.</p>
+            </div>
+
+            <div class="founder-card">
+                <img class="founder-img" src="https://via.placeholder.com/100" alt="Founder 3">
+                <h2>Sophia Patel</h2>
+                <h3>Co-Founder & CTO</h3>
+                <p>Sophia drives our technology, making sure our platform is smooth, reliable, and a step ahead in convenience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Pacy Parcels. Crafted with passion and precision.</p>
+        <p>Designed with ✨ by Pacy Parcels</p>
+    </footer>
+
+</body>
+</html>

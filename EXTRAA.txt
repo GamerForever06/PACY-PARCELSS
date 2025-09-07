@@ -1,0 +1,11 @@
+EXTRA CODE IN STANDARD DELIEVERY 
+
+<label for="deliveryType">Hostel Name</label>
+        <select id="deliveryType" name="deliveryType" required>
+          <option value="">--Select--</option>
+          <option value="standard" selected></option>
+          <option value="express">Express Delivery</option>
+          <option value="campus">Campus Delivery</option>
+        </select>
+
+
